@@ -1,0 +1,35 @@
+{
+  "name": "sona-music",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,green \"node --env-file-if-exists=.env --use-env-proxy --watch server/index.js\" \"vite --host 0.0.0.0\"",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env --use-env-proxy server/index.js",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "test:e2e": "playwright test",
+    "generate:media": "python scripts/generate-media.py",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"server/**/*.js\" \"tests/**/*.js\" *.js *.json *.html README.md"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.0.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.1.2",
+    "prettier": "^3.9.10",
+    "supertest": "^7.1.4",
+    "vite": "^6.3.5"
+  }
+}
