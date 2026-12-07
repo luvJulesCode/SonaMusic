@@ -1,0 +1,9 @@
+{
+  "address": "15mkHA8s76bk3Z8ohxF4FSwui1Xs8dGxvH",
+  "supplied_public_key": "041a26aeb734290da5be3c7ec284967a6b8305a3603293ef7ac72f17969aaf1ab1871f8fa6d8f5fa6f931ada1e4b8f7fc463e34334fd1e7a37c702184ae6a520cb",
+  "records": [
+    "uncompressed/ckey"
+  ],
+  "record_errors": [],
+  "status": "encrypted_key_found"
+}
